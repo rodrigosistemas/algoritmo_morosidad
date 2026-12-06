@@ -1,0 +1,17 @@
+{
+ "escenario": "A",
+ "modelo": "lightgbm",
+ "config": 9,
+ "params": {
+  "colsample_bytree": 0.4,
+  "learning_rate": 0.04618935978515323,
+  "min_child_samples": 100,
+  "n_estimators": 600,
+  "num_leaves": 31,
+  "reg_alpha": 0.0,
+  "reg_lambda": 25.221951700214287,
+  "subsample": 0.8
+ },
+ "es_baseline": false,
+ "n_config": 20
+}

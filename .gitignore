@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+datos_crudos/*
+!datos_crudos/LEEME.md
+artefactos/features_*.csv
+artefactos/oof_*.csv

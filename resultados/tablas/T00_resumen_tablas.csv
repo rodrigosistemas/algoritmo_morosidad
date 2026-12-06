@@ -1,0 +1,9 @@
+﻿tabla,filas,columnas,columnas_con_nulos
+application_train,307511,122,67
+application_test,48744,121,64
+bureau,1716428,17,7
+bureau_balance,27299925,3,0
+previous_application,1670214,37,16
+installments_payments,13605401,8,2
+credit_card_balance,3840312,23,9
+pos_cash_balance,10001358,8,2

@@ -1,0 +1,7 @@
+﻿tabla,regla,filas_usadas
+bureau,DAYS_CREDIT <= 0 (créditos abiertos en o antes de la solicitud),1465325
+bureau_balance,MONTHS_BALANCE <= -1 (sin el mes 0); solo créditos que existen en bureau,14355942
+previous_application,DAYS_DECISION < 0,1413701
+installments_payments,DAYS_INSTALMENT < 0 (vencimiento anterior a la solicitud),11591592
+pos_cash_balance,MONTHS_BALANCE <= -1,8543375
+credit_card_balance,MONTHS_BALANCE <= -1,3227965

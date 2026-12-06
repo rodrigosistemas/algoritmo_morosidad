@@ -1,0 +1,49 @@
+﻿Variable,Familia,Fórmula,Norma o sustento,Tabla de origen,Escenario,Nota
+buro_n,Agregado crudo,Número de créditos en el buró,— (agregado crudo),bureau,A,
+buro_suma_credito,Agregado crudo,Suma de AMT_CREDIT_SUM,— (agregado crudo),bureau,A,
+buro_suma_deuda,Agregado crudo,Suma de AMT_CREDIT_SUM_DEBT,— (agregado crudo),bureau,A,
+buro_media_days_credit,Agregado crudo,Media de DAYS_CREDIT,— (agregado crudo),bureau,A,
+buro_max_dias_vencido,Agregado crudo,Máximo de CREDIT_DAY_OVERDUE,— (agregado crudo),bureau,A,
+buro_suma_monto_vencido,Agregado crudo,Suma de AMT_CREDIT_SUM_OVERDUE,— (agregado crudo),bureau,A,
+buro_max_monto_vencido,Agregado crudo,Máximo de AMT_CREDIT_MAX_OVERDUE,— (agregado crudo),bureau,A,
+buro_suma_prolongaciones,Agregado crudo,Suma de CNT_CREDIT_PROLONG,— (agregado crudo),bureau,A,
+prev_n,Agregado crudo,Número de solicitudes previas,— (agregado crudo),previous_application,A,
+prev_n_aprobadas,Agregado crudo,Solicitudes previas con NAME_CONTRACT_STATUS = Approved,— (agregado crudo),previous_application,A,
+prev_n_rechazadas,Agregado crudo,Solicitudes previas con NAME_CONTRACT_STATUS = Refused,— (agregado crudo),previous_application,A,
+prev_media_credito,Agregado crudo,Media de AMT_CREDIT,— (agregado crudo),previous_application,A,
+prev_media_anualidad,Agregado crudo,Media de AMT_ANNUITY,— (agregado crudo),previous_application,A,
+cuotas_n,Agregado crudo,Número de cuotas previas registradas,— (agregado crudo),installments_payments,A,
+cuotas_media_instalado,Agregado crudo,Media de AMT_INSTALMENT,— (agregado crudo),installments_payments,A,
+cuotas_media_pagado,Agregado crudo,Media de AMT_PAYMENT,— (agregado crudo),installments_payments,A,
+pos_n,Agregado crudo,Número de registros mensuales,— (agregado crudo),pos_cash_balance,A,
+pos_media_dpd,Agregado crudo,Media de SK_DPD,— (agregado crudo),pos_cash_balance,A,
+pos_max_dpd,Agregado crudo,Máximo de SK_DPD,— (agregado crudo),pos_cash_balance,A,
+tarjeta_n,Agregado crudo,Número de registros mensuales,— (agregado crudo),credit_card_balance,A,
+tarjeta_media_saldo,Agregado crudo,Media de AMT_BALANCE,— (agregado crudo),credit_card_balance,A,
+tarjeta_media_limite,Agregado crudo,Media de AMT_CREDIT_LIMIT_ACTUAL,— (agregado crudo),credit_card_balance,A,
+tarjeta_media_dpd,Agregado crudo,Media de SK_DPD,— (agregado crudo),credit_card_balance,A,
+tarjeta_max_dpd,Agregado crudo,Máximo de SK_DPD,— (agregado crudo),credit_card_balance,A,
+balance_n_meses,Agregado crudo,Número de meses con saldo registrado,— (agregado crudo),bureau_balance,A,
+cuota_sobre_ingreso,Construida,AMT_ANNUITY / AMT_INCOME_TOTAL,Res. SBS 6941-2008,application,A y B,El dataset no indica el periodo del ingreso
+credito_sobre_ingreso,Construida,AMT_CREDIT / AMT_INCOME_TOTAL,Res. SBS 6941-2008,application,A y B,
+prestamo_sobre_valor,Construida,AMT_CREDIT / AMT_GOODS_PRICE,Literatura: Ali et al. (2021); Özturkkal y Wahlstrøm (2025),application,A y B,Viene de la literatura; no hay norma SBS que lo respalde
+deuda_total_sobre_ingreso,Construida,"(AMT_CREDIT + suma de AMT_CREDIT_SUM_DEBT de créditos activos, con piso 0) / AMT_INCOME_TOTAL",Res. SBS 6941-2008,application + bureau,A,
+cuota_total_sobre_ingreso,Construida,(AMT_ANNUITY + suma de AMT_ANNUITY de créditos activos del buró) / AMT_INCOME_TOTAL,Res. SBS 6941-2008,application + bureau,A,AMT_ANNUITY del buró es nula en ~71 % de los registros
+n_acreedores_activos,Construida,Créditos del buró con CREDIT_ACTIVE = Active,Res. SBS 6941-2008,bureau,A,El buró no dice quién es el acreedor: cada crédito activo cuenta como uno
+max_atraso_cuotas_6m,Construida,"Máx. de (DAYS_ENTRY_PAYMENT − DAYS_INSTALMENT) en los últimos 6 meses, piso 0",Res. SBS 11356-2008,installments_payments,A,Cuota sin pago registrado: atraso = −DAYS_INSTALMENT
+max_atraso_cuotas_12m,Construida,"Igual, últimos 12 meses",Res. SBS 11356-2008,installments_payments,A,
+max_atraso_cuotas_hist,Construida,"Igual, historial completo",Res. SBS 11356-2008,installments_payments,A,
+cat_sbs_previa_6m,Construida,"Categoría de consumo: 0 Normal (≤8 d), 1 CPP (9-30), 2 Deficiente (31-60), 3 Dudoso (61-120), 4 Pérdida (>120)",Res. SBS 11356-2008,installments_payments (de max_atraso_cuotas_6m),A,Nula si no hay cuotas en el periodo
+cat_sbs_previa_12m,Construida,"Igual, últimos 12 meses",Res. SBS 11356-2008,installments_payments (de max_atraso_cuotas_12m),A,Nula si no hay cuotas en el periodo
+n_cuotas_cpp_12m,Construida,Cuotas de los últimos 12 meses con atraso de 9 a 30 días,Res. SBS 11356-2008,installments_payments,A,
+n_cuotas_deficiente_12m,Construida,Cuotas de los últimos 12 meses con atraso de 31 a 60 días,Res. SBS 11356-2008,installments_payments,A,
+n_cuotas_dudoso_12m,Construida,Cuotas de los últimos 12 meses con atraso de 61 a 120 días,Res. SBS 11356-2008,installments_payments,A,
+n_cuotas_perdida_12m,Construida,Cuotas de los últimos 12 meses con atraso mayor a 120 días,Res. SBS 11356-2008,installments_payments,A,
+pct_cuotas_atraso_12m,Construida,Cuotas de los últimos 12 meses con atraso > 8 días / cuotas de los últimos 12 meses,Res. SBS 11356-2008,installments_payments,A,Nula si no hay cuotas en el periodo
+n_creditos_buro_vencidos_8d,Construida,Créditos del buró con CREDIT_DAY_OVERDUE > 8,Res. SBS 11356-2008,bureau,A,
+n_meses_buro_31mas_12m,Construida,Meses de los últimos 12 con STATUS 2 a 5 (atraso de 31 días o más),Res. SBS 11356-2008,bureau_balance + bureau,A,
+max_estado_buro_12m,Construida,Máx. categoría SBS (0-4) de STATUS en los últimos 12 meses,Res. SBS 11356-2008,bureau_balance + bureau,A,"STATUS 1 va a CPP; 3 y 4 a Dudoso; 5 a Pérdida; 0, C y X a Normal"
+n_cuotas_incumplidas_hist,Construida,Cuotas previas con atraso > 8 días (o sin pago y vencidas),Art. 1561 Código Civil,installments_payments,A,El art. 1561 no fija días: el límite de 8 días es una definición propia
+n_cuotas_incumplidas_12m,Construida,"Igual, últimos 12 meses",Art. 1561 Código Civil,installments_payments,A,
+flag_art1561_hist,Construida,1 si n_cuotas_incumplidas_hist >= 3 (sucesivas o no),Art. 1561 Código Civil,installments_payments,A,0 también para clientes sin historial
+flag_art1561_12m,Construida,1 si n_cuotas_incumplidas_12m >= 3 (sucesivas o no),Art. 1561 Código Civil,installments_payments,A,0 también para clientes sin historial

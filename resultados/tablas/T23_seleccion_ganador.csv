@@ -1,0 +1,7 @@
+﻿escenario,mejor_por_auc,otro,folds_gana_el_mejor,empate_con_el_mejor,ganador
+A,lightgbm,random_forest,5,False,lightgbm
+A,lightgbm,regresion_logistica,5,False,lightgbm
+A,lightgbm,xgboost,5,False,lightgbm
+B,lightgbm,random_forest,5,False,lightgbm
+B,lightgbm,regresion_logistica,5,False,lightgbm
+B,lightgbm,xgboost,4,False,lightgbm

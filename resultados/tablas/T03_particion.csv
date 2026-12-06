@@ -1,0 +1,4 @@
+﻿Subconjunto,Solicitudes,% del total,Morosos (TARGET = 1),% de morosos
+Entrenamiento,"246,008",80.00%,"19,860",8.07%
+Prueba,"61,503",20.00%,"4,965",8.07%
+Total,"307,511",100.00%,"24,825",8.07%

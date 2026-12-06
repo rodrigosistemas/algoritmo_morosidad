@@ -1,0 +1,14 @@
+﻿Grupo de variables,N.º de columnas,Ejemplos,Escenario
+Identificador y objetivo,2,"SK_ID_CURR, TARGET",—
+Tipo de contrato,1,NAME_CONTRACT_TYPE,A y B
+"Ingreso, monto, cuota y precio del bien",4,"AMT_INCOME_TOTAL, AMT_CREDIT, AMT_ANNUITY, AMT_GOODS_PRICE",A y B
+Perfil sociodemográfico,8,"DAYS_BIRTH, NAME_EDUCATION_TYPE, NAME_FAMILY_STATUS, CODE_GENDER, …",A y B
+Empleo y ocupación,4,"NAME_INCOME_TYPE, OCCUPATION_TYPE, DAYS_EMPLOYED, ORGANIZATION_TYPE",A y B
+Puntajes de fuentes externas,3,"EXT_SOURCE_1, EXT_SOURCE_2, EXT_SOURCE_3",Solo A
+Documentos presentados,20,FLAG_DOCUMENT_2 … FLAG_DOCUMENT_21,A y B
+Consultas al buró,6,AMT_REQ_CREDIT_BUREAU_HOUR … AMT_REQ_CREDIT_BUREAU_YEAR,Solo A
+Círculo social,4,"OBS_30_CNT_SOCIAL_CIRCLE, DEF_30_CNT_SOCIAL_CIRCLE, …",Solo A
+Vivienda y edificio,47,"APARTMENTS_AVG, LIVINGAREA_MODE, FLOORSMAX_MEDI, …",A y B
+Región y proceso de solicitud,11,"REGION_RATING_CLIENT, REG_CITY_NOT_WORK_CITY, HOUR_APPR_PROCESS_START, …",A y B
+"Bienes, contacto y trámites",12,"FLAG_OWN_CAR, FLAG_OWN_REALTY, DAYS_REGISTRATION, FLAG_EMAIL, …",A y B
+Total,122,,
